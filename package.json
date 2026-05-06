@@ -1,0 +1,18 @@
+{
+  "name": "yoon-mango-portfolio-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "node scripts/build-app.cjs",
+    "postinstall": "node scripts/build-app.cjs",
+    "prestart": "node scripts/ensure-build.cjs",
+    "start": "node backend/server.js",
+    "dev": "npm --prefix frontend run dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
