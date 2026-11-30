@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../app/illustrations/sd/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation'\r\n\r\nexport default function SDPage() {\r\n  redirect('/illustrations')\r\n}\r\n"],"names":["SDPage"],"mappings":"8LAAA,EAAA,CAAA,CAAA,OAAA,IAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,CAAA,EAAA,EAAA,QAAA,AAAQ,EAAC,iBACX"}

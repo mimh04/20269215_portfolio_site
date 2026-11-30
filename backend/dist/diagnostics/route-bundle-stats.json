@@ -1,0 +1,170 @@
+[
+  {
+    "route": "/introduction",
+    "firstLoadUncompressedJsBytes": 1050502,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0imfpanidg6v6.js",
+      "dist\\static\\chunks\\0mrygax_2m132.js",
+      "dist\\static\\chunks\\0hpxsz.bf38mz.js",
+      "dist\\static\\chunks\\0x4cfww4j09kf.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/admin",
+    "firstLoadUncompressedJsBytes": 616712,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0v.vkmiqr1c2e.js",
+      "dist\\static\\chunks\\0mrygax_2m132.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/works",
+    "firstLoadUncompressedJsBytes": 561208,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\01015t8x14izb.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/commission",
+    "firstLoadUncompressedJsBytes": 560911,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0b_6sedc9s.-x.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/illustrations",
+    "firstLoadUncompressedJsBytes": 560887,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\08ozc76.~7z94.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/works/story",
+    "firstLoadUncompressedJsBytes": 560887,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\08ozc76.~7z94.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/works/storyboard",
+    "firstLoadUncompressedJsBytes": 560887,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\08ozc76.~7z94.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/works/webtoon",
+    "firstLoadUncompressedJsBytes": 560887,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\08ozc76.~7z94.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 560167,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 560167,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/illustrations/ld",
+    "firstLoadUncompressedJsBytes": 560167,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  },
+  {
+    "route": "/illustrations/sd",
+    "firstLoadUncompressedJsBytes": 560167,
+    "firstLoadChunkPaths": [
+      "dist\\static\\chunks\\0rlclr4zk1s3n.js",
+      "dist\\static\\chunks\\0d3shmwh5_nmn.js",
+      "dist\\static\\chunks\\0_hicfcqze1q9.js",
+      "dist\\static\\chunks\\07uz2g0_38qia.js",
+      "dist\\static\\chunks\\0yondcc-1-kzm.js",
+      "dist\\static\\chunks\\0~ioobwaegd50.js",
+      "dist\\static\\chunks\\turbopack-03.bfw_5ha5tt.js"
+    ]
+  }
+]

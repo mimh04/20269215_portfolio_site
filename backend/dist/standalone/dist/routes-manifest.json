@@ -1,0 +1,159 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/arts",
+      "regex": "^/api/arts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/arts(?:/)?$"
+    },
+    {
+      "page": "/api/arts/file",
+      "regex": "^/api/arts/file(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/arts/file(?:/)?$"
+    },
+    {
+      "page": "/api/chat",
+      "regex": "^/api/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chat(?:/)?$"
+    },
+    {
+      "page": "/api/delete",
+      "regex": "^/api/delete(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/delete(?:/)?$"
+    },
+    {
+      "page": "/api/file",
+      "regex": "^/api/file(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/file(?:/)?$"
+    },
+    {
+      "page": "/api/upload",
+      "regex": "^/api/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/upload(?:/)?$"
+    },
+    {
+      "page": "/commission",
+      "regex": "^/commission(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/commission(?:/)?$"
+    },
+    {
+      "page": "/illustrations",
+      "regex": "^/illustrations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/illustrations(?:/)?$"
+    },
+    {
+      "page": "/illustrations/ld",
+      "regex": "^/illustrations/ld(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/illustrations/ld(?:/)?$"
+    },
+    {
+      "page": "/illustrations/sd",
+      "regex": "^/illustrations/sd(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/illustrations/sd(?:/)?$"
+    },
+    {
+      "page": "/introduction",
+      "regex": "^/introduction(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/introduction(?:/)?$"
+    },
+    {
+      "page": "/works",
+      "regex": "^/works(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/works(?:/)?$"
+    },
+    {
+      "page": "/works/story",
+      "regex": "^/works/story(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/works/story(?:/)?$"
+    },
+    {
+      "page": "/works/storyboard",
+      "regex": "^/works/storyboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/works/storyboard(?:/)?$"
+    },
+    {
+      "page": "/works/webtoon",
+      "regex": "^/works/webtoon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/works/webtoon(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
