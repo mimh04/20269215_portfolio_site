@@ -24,7 +24,7 @@ export function SidebarNav() {
   }
 
   return (
-    <aside className="flex h-screen w-64 flex-col border-r border-sidebar-border bg-sidebar">
+    <aside className="hidden h-screen w-64 flex-shrink-0 flex-col border-r border-sidebar-border bg-sidebar lg:flex">
       {/* Logo / Title */}
       <Link href="/" className="flex items-center gap-3 border-b border-sidebar-border px-6 py-5 hover:bg-sidebar-accent/50 transition-colors cursor-pointer">
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/30 p-1">

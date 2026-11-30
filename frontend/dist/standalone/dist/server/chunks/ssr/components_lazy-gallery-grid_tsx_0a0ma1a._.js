@@ -1,3 +1,0 @@
-module.exports=[17266,a=>{"use strict";var b=a.i(87924);let c=(0,a.i(19721).default)(async()=>{},{loadableGenerated:{modules:[35250]},ssr:!1,loading:()=>(0,b.jsx)("div",{className:"rounded-2xl border border-border/50 bg-white/70 p-6 text-sm text-muted-foreground shadow-sm backdrop-blur-sm",children:"갤러리를 불러오는 중입니다..."})});a.s(["LazyGalleryGrid",0,function({category:a,emptyMessage:d}){return(0,b.jsx)(c,{category:a,emptyMessage:d})}])}];
-
-//# sourceMappingURL=components_lazy-gallery-grid_tsx_0a0ma1a._.js.map

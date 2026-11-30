@@ -1,3 +1,0 @@
-module.exports=[33840,a=>{"use strict";var b=a.i(87924);let c=(0,a.i(19721).default)(async()=>{},{loadableGenerated:{modules:[97182]},ssr:!1,loading:()=>(0,b.jsx)("div",{className:"rounded-2xl border border-border/50 bg-white/70 p-6 text-sm text-muted-foreground shadow-sm backdrop-blur-sm",children:"커미션 폼을 불러오는 중입니다..."})});a.s(["LazyCommissionForm",0,function(){return(0,b.jsx)(c,{})}])}];
-
-//# sourceMappingURL=components_lazy-commission-form_tsx_01mwdji._.js.map

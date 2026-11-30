@@ -14,7 +14,7 @@ export interface ArtAsset {
   updatedAt: string
 }
 
-const GALLERY_CATEGORIES: readonly GalleryCategory[] = ['webtoon', 'story', 'ld', 'sd']
+const GALLERY_CATEGORIES: readonly GalleryCategory[] = ['webtoon', 'story', 'storyboard', 'ld', 'sd']
 const ALLOWED_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif'])
 
 export function isGalleryCategory(value: string): value is GalleryCategory {

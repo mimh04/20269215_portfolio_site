@@ -4,7 +4,7 @@ export interface GalleryItem {
   title: string
   description: string
   images: string[] // URLs from Vercel Blob
-  category: 'webtoon' | 'story' | 'ld' | 'sd'
+  category: 'webtoon' | 'story' | 'storyboard' | 'ld' | 'sd'
   layout?: {
     variant: 'webtoon-story'
     cards: Array<{
@@ -22,6 +22,8 @@ export interface Profile {
   name: string
   bio: string
   avatar: string
+  contact?: string
+  email?: string
   socialLinks: {
     platform: string
     url: string
@@ -67,19 +69,16 @@ export const navigationItems: NavItem[] = [
     href: '/works',
     children: [
       { label: '웹툰', href: '/works/webtoon' },
-      { label: '스토리', href: '/works/story' },
+      { label: '오리지널 기획안', href: '/works/story' },
+      { label: '콘티', href: '/works/storyboard' },
     ],
   },
   {
     label: '일러스트',
     href: '/illustrations',
-    children: [
-      { label: 'LD', href: '/illustrations/ld' },
-      { label: 'SD', href: '/illustrations/sd' },
-    ],
   },
   {
-    label: '커미션 문의',
+    label: '커미션/작업 문의',
     href: '/commission',
   },
 ]

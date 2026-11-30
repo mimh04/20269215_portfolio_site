@@ -8,7 +8,7 @@ import type { GalleryItem } from '@/lib/types'
 import { ImageModal } from './image-modal'
 
 interface GalleryGridProps {
-  category: 'webtoon' | 'story' | 'ld' | 'sd'
+  category: GalleryItem['category'] | GalleryItem['category'][]
   emptyMessage?: string
 }
 
@@ -20,9 +20,18 @@ interface ArtsApiItem {
 
 const CATEGORY_DESCRIPTIONS: Record<GalleryItem['category'], string> = {
   webtoon: 'src/arts 폴더에서 불러온 웹툰 아트워크',
-  story: 'src/arts 폴더에서 불러온 스토리 아트워크',
+  story: 'src/arts 폴더에서 불러온 오리지널 기획안',
+  storyboard: 'src/arts 폴더에서 불러온 콘티',
   ld: 'src/arts 폴더에서 불러온 LD 일러스트',
   sd: 'src/arts 폴더에서 불러온 SD 일러스트',
+}
+
+const CATEGORY_LABELS: Record<GalleryItem['category'], string> = {
+  webtoon: '웹툰',
+  story: '오리지널 기획안',
+  storyboard: '콘티',
+  ld: 'LD',
+  sd: 'SD',
 }
 
 export function GalleryGrid({ category, emptyMessage = '아직 작품이 없습니다.' }: GalleryGridProps) {
@@ -34,25 +43,33 @@ export function GalleryGrid({ category, emptyMessage = '아직 작품이 없습�
     let isMounted = true
 
     const loadItems = async () => {
-      const localItems = getGalleryItems(category)
+      const categories = Array.isArray(category) ? category : [category]
+      const localItems = getGalleryItems().filter((item) => categories.includes(item.category))
       let artsItems: GalleryItem[] = []
 
       try {
-        const response = await fetch(`/api/arts?category=${category}`, { cache: 'no-store' })
-        if (response.ok) {
-          const data = (await response.json()) as { items?: ArtsApiItem[] }
-          const serverItems = Array.isArray(data.items) ? data.items : []
+        const categoryItems = await Promise.all(
+          categories.map(async (currentCategory) => {
+            const response = await fetch(`/api/arts?category=${currentCategory}`, { cache: 'no-store' })
+            if (!response.ok) {
+              throw new Error(`Failed to load ${currentCategory} arts`)
+            }
 
-          artsItems = serverItems.map((item) => ({
-            id: `arts-${item.relativePath}`,
-            title: item.title,
-            description: CATEGORY_DESCRIPTIONS[category],
-            images: [buildArtImageToken(item.relativePath)],
-            category,
-            createdAt: item.updatedAt,
-            updatedAt: item.updatedAt,
-          }))
-        }
+            const data = (await response.json()) as { items?: ArtsApiItem[] }
+            const serverItems = Array.isArray(data.items) ? data.items : []
+
+            return serverItems.map((item) => ({
+              id: `arts-${item.relativePath}`,
+              title: item.title,
+              description: CATEGORY_DESCRIPTIONS[currentCategory],
+              images: [buildArtImageToken(item.relativePath)],
+              category: currentCategory,
+              createdAt: item.updatedAt,
+              updatedAt: item.updatedAt,
+            }))
+          })
+        )
+        artsItems = categoryItems.flat()
       } catch (error) {
         console.error('Failed to load arts assets:', error)
       }
@@ -134,6 +151,9 @@ export function GalleryGrid({ category, emptyMessage = '아직 작품이 없습�
 
             {/* Content */}
             <div className="p-4">
+              <span className="mb-2 inline-flex rounded-full bg-primary/10 px-2.5 py-1 text-xs font-medium text-primary-foreground">
+                {CATEGORY_LABELS[item.category]}
+              </span>
               <h3 className="mb-1 font-semibold text-card-foreground line-clamp-1">
                 {item.title}
               </h3>

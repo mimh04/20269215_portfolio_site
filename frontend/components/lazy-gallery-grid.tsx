@@ -6,7 +6,7 @@ import type { GalleryItem } from '@/lib/types'
 type GalleryCategory = GalleryItem['category']
 
 interface LazyGalleryGridProps {
-  category: GalleryCategory
+  category: GalleryCategory | GalleryCategory[]
   emptyMessage?: string
 }
 

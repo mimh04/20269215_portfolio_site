@@ -20,9 +20,9 @@ export default function CommissionPage() {
       <div className="relative mb-12 text-center">
         <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-2 shadow-sm backdrop-blur-sm">
           <Mail className="h-4 w-4 text-primary-foreground" />
-          <span className="text-sm font-medium text-foreground">커미션</span>
+          <span className="text-sm font-medium text-foreground">커미션/작업 문의</span>
         </div>
-        <h1 className="mb-4 text-4xl font-bold text-foreground">커미션 문의</h1>
+        <h1 className="mb-4 text-4xl font-bold text-foreground">커미션/작업 문의</h1>
         <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
           ୨୧ 간편 신청 ୨୧ ིྀ
         </p>

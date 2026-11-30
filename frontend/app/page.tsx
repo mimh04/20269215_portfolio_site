@@ -140,7 +140,7 @@ export default function HomePage() {
                         <span className="highlight-text text-lg font-extrabold text-[#20496d]">Introduction</span>
                       </div>
                       <p className="text-xs text-[#4d7392] sm:text-sm">
-                        <span className="font-semibold text-[#305c82]">- 즐겁게 인사하기</span>, 반겨주기 |_-｡)
+                        <span className="font-semibold text-[#305c82]">- </span>|_-｡
                     
                       </p>
                     </div>
@@ -166,7 +166,7 @@ export default function HomePage() {
                       </div>
                       <p className="text-xs text-[#4d7392] sm:text-sm">
                         
-                        <span className="rounded bg-[#d8f0fb] px-1 font-semibold text-[#305c82]">- 웹툰과{' '} 스토리</span>간편하게 감상하기 (*•؎ •)
+                        <span className="rounded bg-[#d8f0fb] px-1 font-semibold text-[#305c82]">- 작품과 일러스트</span> (*•؎ •)
                       </p>
                     </div>
                   </Link>

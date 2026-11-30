@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BookOpen, FileText, ArrowRight, Star } from 'lucide-react'
+import { BookOpen, FileText, Pencil, ArrowRight, Star } from 'lucide-react'
 import { ArtCategoryCover } from '@/components/art-category-cover'
 
 export default function WorksPage() {
@@ -25,12 +25,12 @@ export default function WorksPage() {
         </div>
         <h1 className="mb-4 text-4xl font-bold text-foreground">작품 갤러리</h1>
         <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-          웹툰과 스토리 기반 작품들을 만나보세요.
+          웹툰, 오리지널 기획안, 콘티 작업을 확인해 보세요.
         </p>
       </div>
 
       {/* Category Cards */}
-      <div className="relative mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
+      <div className="relative mx-auto grid max-w-6xl gap-6 md:grid-cols-2 lg:grid-cols-3">
         {/* Webtoon Card */}
         <Link
           href="/works/webtoon"
@@ -56,14 +56,14 @@ export default function WorksPage() {
           </div>
         </Link>
 
-        {/* Story Card */}
+        {/* Original Plan Card */}
         <Link
           href="/works/story"
           className="group relative overflow-hidden rounded-3xl border border-border/50 bg-white/70 p-8 shadow-sm backdrop-blur-sm transition-all hover:shadow-lg hover:scale-[1.02]"
         >
           <ArtCategoryCover
             category="story"
-            alt="스토리 카테고리 커버"
+            alt="오리지널 기획안 카테고리 커버"
             className="absolute inset-0 h-full w-full object-cover opacity-35 transition-transform duration-500 group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/70 to-white/90" />
@@ -71,11 +71,30 @@ export default function WorksPage() {
           <div className="relative z-10 mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-secondary/50 transition-colors group-hover:bg-secondary/70">
             <FileText className="h-8 w-8 text-secondary-foreground" />
           </div>
-          <h2 className="relative z-10 mb-2 text-2xl font-bold text-card-foreground">스토리</h2>
+          <h2 className="relative z-10 mb-2 text-2xl font-bold text-card-foreground">오리지널 기획안</h2>
           <p className="relative z-10 mb-4 text-muted-foreground">
-            글과 그림이 어우러진 내러티브와 일러스트 스토리 컨셉
+            직접 기획한 이야기와 세계관, 시각 자료
           </p>
           <div className="relative z-10 flex items-center gap-2 text-sm font-medium text-secondary-foreground">
+            갤러리 보기
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </div>
+        </Link>
+
+        {/* Storyboard Card */}
+        <Link
+          href="/works/storyboard"
+          className="group relative overflow-hidden rounded-3xl border border-border/50 bg-white/70 p-8 shadow-sm backdrop-blur-sm transition-all hover:shadow-lg hover:scale-[1.02]"
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/70 to-white/90" />
+          <div className="relative z-10 mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-accent/30 transition-colors group-hover:bg-accent/50">
+            <Pencil className="h-8 w-8 text-accent-foreground" />
+          </div>
+          <h2 className="relative z-10 mb-2 text-2xl font-bold text-card-foreground">콘티</h2>
+          <p className="relative z-10 mb-4 text-muted-foreground">
+            장면 구성과 연출을 담은 스토리보드 작업
+          </p>
+          <div className="relative z-10 flex items-center gap-2 text-sm font-medium text-accent-foreground">
             갤러리 보기
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </div>

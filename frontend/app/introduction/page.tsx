@@ -31,8 +31,8 @@ export default function IntroductionPage() {
         <h1 className="mb-4 text-4xl font-bold text-foreground">page mango</h1>
         <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
           포트폴리오{'  '}와 
-          커미션 신청용{'  '} 
-          홈페이지 입니다. 둘러 보고 가시면 꽤 즐거우실 수도... ꙳⸌♡⸍꙳
+          커미션/작업 제안{'  '} 
+          홈페이지 입니다. ꙳⸌♡⸍꙳
         </p>
       </div>
 

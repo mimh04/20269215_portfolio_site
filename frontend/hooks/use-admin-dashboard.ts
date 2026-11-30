@@ -10,7 +10,7 @@ export type AdminTabType = 'gallery' | 'profile' | 'inquiries'
 export const adminTabs = [
   { id: 'gallery' as const, label: '갤러리', icon: Images },
   { id: 'profile' as const, label: '프로필', icon: User },
-  { id: 'inquiries' as const, label: '커미션 문의 확인', icon: MessageSquare },
+  { id: 'inquiries' as const, label: '커미션/작업 문의 확인', icon: MessageSquare },
 ]
 
 export function useAdminDashboard() {

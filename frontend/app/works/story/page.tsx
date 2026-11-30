@@ -16,11 +16,11 @@ export default function StoryPage() {
       <div className="relative mb-12 text-center">
         <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-2 shadow-sm backdrop-blur-sm">
           <FileText className="h-4 w-4 text-secondary-foreground" />
-          <span className="text-sm font-medium text-foreground">스토리</span>
+          <span className="text-sm font-medium text-foreground">오리지널 기획안</span>
         </div>
-        <h1 className="mb-4 text-4xl font-bold text-foreground">스토리</h1>
+        <h1 className="mb-4 text-4xl font-bold text-foreground">오리지널 기획안</h1>
         <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-          : ̗̀ ♥ˎˊ: 썸네일과 줄거리 : ̗̀ ♥ˎˊ:
+          직접 기획한 이야기와 세계관, 시각 자료를 소개합니다.
         </p>
       </div>
 

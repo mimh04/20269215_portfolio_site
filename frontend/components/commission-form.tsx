@@ -114,7 +114,7 @@ export function CommissionForm() {
       saveInquiry(inquiry)
       window.dispatchEvent(new Event('inquiry-update'))
 
-      toast.success('커미션 문의가 성공적으로 제출되었습니다!')
+      toast.success('커미션/작업 문의가 성공적으로 제출되었습니다!')
       reset()
       setReferenceImages([])
     } catch {

@@ -14,6 +14,8 @@ const DEFAULT_PROFILE: Profile = {
   name: 'Artist Name',
   bio: 'Welcome to my creative portfolio!',
   avatar: '',
+  contact: '',
+  email: '',
   socialLinks: [],
 }
 
@@ -25,7 +27,7 @@ export function AdminProfileEditor() {
 
   useEffect(() => {
     const saved = getProfile()
-    if (saved) setProfile(saved)
+    if (saved) setProfile({ ...DEFAULT_PROFILE, ...saved })
   }, [])
 
   const handleAvatarUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -148,19 +150,39 @@ export function AdminProfileEditor() {
 
         {/* Bio */}
         <div className="mb-6 space-y-2">
-          <Label>Bio</Label>
+          <Label>추가 소개 / 개인 멘트</Label>
           <Textarea
             value={profile.bio}
             onChange={(e) => setProfile((p) => ({ ...p, bio: e.target.value }))}
-            placeholder="Tell visitors about yourself..."
+            placeholder="방문자에게 전하고 싶은 이야기를 적어 주세요."
             rows={4}
           />
+        </div>
+
+        <div className="mb-6 grid gap-4 md:grid-cols-2">
+          <div className="space-y-2">
+            <Label>연락처</Label>
+            <Input
+              value={profile.contact ?? ''}
+              onChange={(e) => setProfile((p) => ({ ...p, contact: e.target.value }))}
+              placeholder="연락 가능한 전화번호 또는 메신저"
+            />
+          </div>
+          <div className="space-y-2">
+            <Label>이메일</Label>
+            <Input
+              type="email"
+              value={profile.email ?? ''}
+              onChange={(e) => setProfile((p) => ({ ...p, email: e.target.value }))}
+              placeholder="name@example.com"
+            />
+          </div>
         </div>
 
         {/* Social Links */}
         <div className="mb-6">
           <div className="mb-3 flex items-center justify-between">
-            <Label>Social Links</Label>
+            <Label>SNS</Label>
             <Button variant="outline" size="sm" onClick={addSocialLink}>
               <Plus className="mr-1 h-4 w-4" />
               Add Link
@@ -168,14 +190,14 @@ export function AdminProfileEditor() {
           </div>
           <div className="space-y-3">
             {profile.socialLinks.length === 0 ? (
-              <p className="text-sm text-muted-foreground">No social links added yet.</p>
+              <p className="text-sm text-muted-foreground">등록된 SNS가 없습니다.</p>
             ) : (
               profile.socialLinks.map((link, index) => (
                 <div key={index} className="flex items-center gap-2">
                   <Input
                     value={link.platform}
                     onChange={(e) => updateSocialLink(index, 'platform', e.target.value)}
-                    placeholder="Platform (e.g., Twitter)"
+                    placeholder="플랫폼 (예: Instagram)"
                     className="w-32"
                   />
                   <Input

@@ -11,10 +11,11 @@ import { getGalleryItems, saveGalleryItem, deleteGalleryItem, generateId } from 
 import type { GalleryItem } from '@/lib/types'
 
 const categories = [
-  { value: 'webtoon', label: 'Webtoon' },
-  { value: 'story', label: 'Story' },
-  { value: 'ld', label: 'LD Illustrations' },
-  { value: 'sd', label: 'SD Illustrations' },
+  { value: 'webtoon', label: '웹툰' },
+  { value: 'story', label: '오리지널 기획안' },
+  { value: 'storyboard', label: '콘티' },
+  { value: 'ld', label: 'LD 일러스트' },
+  { value: 'sd', label: 'SD 일러스트' },
 ] as const
 
 export function AdminGalleryManager() {
@@ -261,7 +262,7 @@ export function AdminGalleryManager() {
                   </span>
                   {(formData.category === 'webtoon' || formData.category === 'story') && (
                     <span className="text-xs text-muted-foreground">
-                      웹툰/스토리 레이아웃은 이미지 4장(메인 1 + 카드 3) 업로드를 권장합니다.
+                      웹툰/오리지널 기획안 레이아웃은 이미지 4장(메인 1 + 카드 3) 업로드를 권장합니다.
                     </span>
                   )}
                 </label>
@@ -270,7 +271,7 @@ export function AdminGalleryManager() {
               {(formData.category === 'webtoon' || formData.category === 'story') && (
                 <div className="mt-4 space-y-3 rounded-lg border border-border bg-card/60 p-4">
                   <div className="text-sm font-medium text-card-foreground">
-                    웹툰/스토리 레이아웃(우측 카드 텍스트)
+                    웹툰/오리지널 기획안 레이아웃(우측 카드 텍스트)
                   </div>
                   {formData.layoutCards.map((card, idx) => (
                     <div key={idx} className="grid gap-3 md:grid-cols-3">

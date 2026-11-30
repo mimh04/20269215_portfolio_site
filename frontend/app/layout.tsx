@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
-import { Analytics } from '@vercel/analytics/next'
 import { MainLayout } from '@/components/main-layout'
 import { Toaster } from '@/components/ui/sonner'
 import './globals.css'
@@ -46,7 +45,6 @@ export default function RootLayout({
       <body className={`${customFont.variable} ${customFont.className} antialiased`}>
         <MainLayout>{children}</MainLayout>
         <Toaster position="bottom-right" />
-        <Analytics />
       </body>
     </html>
   )
